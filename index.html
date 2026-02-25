@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BookFlix</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 BookFlix</h1>
+  <input id="search" placeholder="Search books...">
+</header>
+
+<div id="filters">
+  <select id="genre">
+    <option value="">All genres</option>
+    <option value="fiction">Fiction</option>
+    <option value="romance">Romance</option>
+    <option value="fantasy">Fantasy</option>
+    <option value="history">History</option>
+  </select>
+</div>
+
+<div id="grid"></div>
+
+<div id="modal" class="hidden">
+  <div id="modal-content"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
